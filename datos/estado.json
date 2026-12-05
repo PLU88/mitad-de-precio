@@ -1,0 +1,670 @@
+{
+ "actualizado": "2026-12-05T11:45+00:00",
+ "tiendas": [
+  {
+   "tienda": "Hites",
+   "ok": true,
+   "ofertas": 1896
+  },
+  {
+   "tienda": "Fashion's Park",
+   "ok": true,
+   "ofertas": 0
+  },
+  {
+   "tienda": "Hush Puppies",
+   "ok": true,
+   "ofertas": 825
+  },
+  {
+   "tienda": "Under Armour",
+   "ok": true,
+   "ofertas": 1225
+  },
+  {
+   "tienda": "Crocs",
+   "ok": true,
+   "ofertas": 38
+  },
+  {
+   "tienda": "Vans",
+   "ok": true,
+   "ofertas": 108
+  },
+  {
+   "tienda": "Lippi",
+   "ok": true,
+   "ofertas": 2008
+  },
+  {
+   "tienda": "Merrell",
+   "ok": true,
+   "ofertas": 601
+  },
+  {
+   "tienda": "Blockstore",
+   "ok": true,
+   "ofertas": 141
+  },
+  {
+   "tienda": "Lounge",
+   "ok": true,
+   "ofertas": 134
+  },
+  {
+   "tienda": "Mashini",
+   "ok": true,
+   "ofertas": 1680
+  },
+  {
+   "tienda": "Leonisa",
+   "ok": true,
+   "ofertas": 44
+  },
+  {
+   "tienda": "Only",
+   "ok": true,
+   "ofertas": 3
+  },
+  {
+   "tienda": "Wild Lama",
+   "ok": true,
+   "ofertas": 2
+  },
+  {
+   "tienda": "Volkanica",
+   "ok": true,
+   "ofertas": 239
+  },
+  {
+   "tienda": "Intime",
+   "ok": true,
+   "ofertas": 28
+  },
+  {
+   "tienda": "Umbrale",
+   "ok": true,
+   "ofertas": 197
+  },
+  {
+   "tienda": "Columbia",
+   "ok": true,
+   "ofertas": 338
+  },
+  {
+   "tienda": "abc",
+   "ok": true,
+   "ofertas": 801
+  },
+  {
+   "tienda": "Lineatre",
+   "ok": true,
+   "ofertas": 178
+  },
+  {
+   "tienda": "Lolita LPK",
+   "ok": true,
+   "ofertas": 49
+  },
+  {
+   "tienda": "Raindoor",
+   "ok": true,
+   "ofertas": 192
+  },
+  {
+   "tienda": "Rockford",
+   "ok": true,
+   "ofertas": 1122
+  },
+  {
+   "tienda": "Doite",
+   "ok": true,
+   "ofertas": 3
+  },
+  {
+   "tienda": "Nicopoly",
+   "ok": true,
+   "ofertas": 255
+  },
+  {
+   "tienda": "Falabella",
+   "ok": true,
+   "ofertas": 5095
+  },
+  {
+   "tienda": "Sodimac",
+   "ok": true,
+   "ofertas": 608
+  },
+  {
+   "tienda": "Tricot",
+   "ok": true,
+   "ofertas": 1920
+  },
+  {
+   "tienda": "Maicao",
+   "ok": true,
+   "ofertas": 28
+  },
+  {
+   "tienda": "CIC",
+   "ok": true,
+   "ofertas": 184
+  },
+  {
+   "tienda": "SuperZoo",
+   "ok": true,
+   "ofertas": 12
+  },
+  {
+   "tienda": "Sparta",
+   "ok": true,
+   "ofertas": 1411
+  },
+  {
+   "tienda": "Liola",
+   "ok": true,
+   "ofertas": 996
+  },
+  {
+   "tienda": "Rapsodia",
+   "ok": true,
+   "ofertas": 0
+  },
+  {
+   "tienda": "Ópticas Schilling",
+   "ok": true,
+   "ofertas": 72
+  },
+  {
+   "tienda": "Thomas",
+   "ok": true,
+   "ofertas": 0
+  },
+  {
+   "tienda": "Ellus",
+   "ok": true,
+   "ofertas": 42
+  },
+  {
+   "tienda": "Levi's",
+   "ok": true,
+   "ofertas": 163
+  },
+  {
+   "tienda": "Calvin Klein",
+   "ok": true,
+   "ofertas": 1200
+  },
+  {
+   "tienda": "Tommy Hilfiger",
+   "ok": true,
+   "ofertas": 1537
+  },
+  {
+   "tienda": "Reebok",
+   "ok": true,
+   "ofertas": 304
+  },
+  {
+   "tienda": "Blush-Bar",
+   "ok": true,
+   "ofertas": 38
+  },
+  {
+   "tienda": "Sally Beauty",
+   "ok": true,
+   "ofertas": 46
+  },
+  {
+   "tienda": "Dr. Simi",
+   "ok": true,
+   "ofertas": 0
+  },
+  {
+   "tienda": "Casa Royal",
+   "ok": true,
+   "ofertas": 437
+  },
+  {
+   "tienda": "Electrolux",
+   "ok": true,
+   "ofertas": 59
+  },
+  {
+   "tienda": "Oster",
+   "ok": true,
+   "ofertas": 21
+  },
+  {
+   "tienda": "Swarovski",
+   "ok": true,
+   "ofertas": 98
+  },
+  {
+   "tienda": "Miniso",
+   "ok": true,
+   "ofertas": 40
+  },
+  {
+   "tienda": "Ficcus",
+   "ok": true,
+   "ofertas": 1993
+  },
+  {
+   "tienda": "Pillín",
+   "ok": true,
+   "ofertas": 1978
+  },
+  {
+   "tienda": "Colloky",
+   "ok": true,
+   "ofertas": 2000
+  },
+  {
+   "tienda": "Motorola",
+   "ok": true,
+   "ofertas": 1
+  },
+  {
+   "tienda": "Nostalgic",
+   "ok": true,
+   "ofertas": 597
+  },
+  {
+   "tienda": "Guante",
+   "ok": true,
+   "ofertas": 117
+  },
+  {
+   "tienda": "Amphora",
+   "ok": true,
+   "ofertas": 3309
+  },
+  {
+   "tienda": "Steve Madden",
+   "ok": true,
+   "ofertas": 118
+  },
+  {
+   "tienda": "Avon",
+   "ok": true,
+   "ofertas": 0
+  },
+  {
+   "tienda": "Petrizzio",
+   "ok": true,
+   "ofertas": 11
+  },
+  {
+   "tienda": "Farmex",
+   "ok": true,
+   "ofertas": 111
+  },
+  {
+   "tienda": "Dermotienda",
+   "ok": true,
+   "ofertas": 0
+  },
+  {
+   "tienda": "Ópticas GMO",
+   "ok": true,
+   "ofertas": 270
+  },
+  {
+   "tienda": "Kitchen Center",
+   "ok": true,
+   "ofertas": 390
+  },
+  {
+   "tienda": "Tramontina",
+   "ok": true,
+   "ofertas": 26
+  },
+  {
+   "tienda": "Sur Diseño",
+   "ok": true,
+   "ofertas": 1
+  },
+  {
+   "tienda": "Patagonia",
+   "ok": true,
+   "ofertas": 1
+  },
+  {
+   "tienda": "Salomon",
+   "ok": true,
+   "ofertas": 24
+  },
+  {
+   "tienda": "Petvet",
+   "ok": true,
+   "ofertas": 69
+  },
+  {
+   "tienda": "Contrapunto",
+   "ok": true,
+   "ofertas": 1
+  },
+  {
+   "tienda": "Bebesit",
+   "ok": true,
+   "ofertas": 409
+  },
+  {
+   "tienda": "The Body Shop",
+   "ok": true,
+   "ofertas": 0
+  },
+  {
+   "tienda": "EcoFarmacias",
+   "ok": true,
+   "ofertas": 0
+  },
+  {
+   "tienda": "Feria Chilena del Libro",
+   "ok": false,
+   "error": "No se pudo conectar: <urlopen error timed out>"
+  },
+  {
+   "tienda": "Zara",
+   "ok": false,
+   "error": "Respuesta inesperada: las ofertas cargadas tienen más de 48 horas; hay que renovarlas."
+  },
+  {
+   "tienda": "H&M",
+   "ok": true,
+   "ofertas": 14
+  },
+  {
+   "tienda": "Casaideas",
+   "ok": true,
+   "ofertas": 125
+  },
+  {
+   "tienda": "iO",
+   "ok": true,
+   "ofertas": 135
+  },
+  {
+   "tienda": "Mercado Libre",
+   "ok": false,
+   "error": "Respuesta inesperada: las ofertas cargadas tienen más de 48 horas; hay que renovarlas."
+  },
+  {
+   "tienda": "Ash",
+   "ok": true,
+   "ofertas": 167
+  },
+  {
+   "tienda": "El Volcán",
+   "ok": true,
+   "ofertas": 112
+  },
+  {
+   "tienda": "Kitchen House",
+   "ok": true,
+   "ofertas": 45
+  },
+  {
+   "tienda": "Imahe",
+   "ok": true,
+   "ofertas": 135
+  },
+  {
+   "tienda": "KW Market",
+   "ok": true,
+   "ofertas": 118
+  },
+  {
+   "tienda": "Kios Club",
+   "ok": true,
+   "ofertas": 196
+  },
+  {
+   "tienda": "Tienda Copec",
+   "ok": true,
+   "ofertas": 879
+  },
+  {
+   "tienda": "Porcelanosa",
+   "ok": true,
+   "ofertas": 57
+  },
+  {
+   "tienda": "Menajexpress",
+   "ok": true,
+   "ofertas": 0
+  },
+  {
+   "tienda": "Punto Chef",
+   "ok": true,
+   "ofertas": 0
+  },
+  {
+   "tienda": "Importclick",
+   "ok": true,
+   "ofertas": 3
+  },
+  {
+   "tienda": "Eurohome",
+   "ok": true,
+   "ofertas": 0
+  },
+  {
+   "tienda": "Baima Family",
+   "ok": true,
+   "ofertas": 3
+  },
+  {
+   "tienda": "Jior",
+   "ok": true,
+   "ofertas": 322
+  },
+  {
+   "tienda": "Spot Essence",
+   "ok": true,
+   "ofertas": 2
+  },
+  {
+   "tienda": "Agua House Deco",
+   "ok": true,
+   "ofertas": 1
+  },
+  {
+   "tienda": "Kado",
+   "ok": true,
+   "ofertas": 122
+  },
+  {
+   "tienda": "Hoga",
+   "ok": true,
+   "ofertas": 413
+  },
+  {
+   "tienda": "Casa Limón",
+   "ok": true,
+   "ofertas": 20
+  },
+  {
+   "tienda": "Patio Oriente",
+   "ok": true,
+   "ofertas": 5
+  },
+  {
+   "tienda": "DKO Home",
+   "ok": true,
+   "ofertas": 10
+  },
+  {
+   "tienda": "Form",
+   "ok": true,
+   "ofertas": 164
+  },
+  {
+   "tienda": "El Garage",
+   "ok": true,
+   "ofertas": 5
+  },
+  {
+   "tienda": "Casa Mía Deco",
+   "ok": true,
+   "ofertas": 5
+  },
+  {
+   "tienda": "Casa en Orden",
+   "ok": true,
+   "ofertas": 1
+  },
+  {
+   "tienda": "Humana",
+   "ok": true,
+   "ofertas": 731
+  },
+  {
+   "tienda": "Jacinta",
+   "ok": true,
+   "ofertas": 174
+  },
+  {
+   "tienda": "Anastassia",
+   "ok": true,
+   "ofertas": 48
+  },
+  {
+   "tienda": "Stern",
+   "ok": false,
+   "error": "La tienda bloqueó la consulta (error 401)."
+  },
+  {
+   "tienda": "Surprice",
+   "ok": true,
+   "ofertas": 503
+  },
+  {
+   "tienda": "Kliper",
+   "ok": true,
+   "ofertas": 1698
+  },
+  {
+   "tienda": "Todo Moda",
+   "ok": true,
+   "ofertas": 18
+  },
+  {
+   "tienda": "Mota",
+   "ok": true,
+   "ofertas": 92
+  },
+  {
+   "tienda": "Ludovica",
+   "ok": true,
+   "ofertas": 120
+  },
+  {
+   "tienda": "Amanda Moda",
+   "ok": true,
+   "ofertas": 13
+  },
+  {
+   "tienda": "Isidora",
+   "ok": true,
+   "ofertas": 103
+  },
+  {
+   "tienda": "Eclipse",
+   "ok": true,
+   "ofertas": 203
+  },
+  {
+   "tienda": "Tus Mascotas",
+   "ok": true,
+   "ofertas": 133
+  },
+  {
+   "tienda": "Pet City",
+   "ok": true,
+   "ofertas": 61
+  },
+  {
+   "tienda": "Bsoul",
+   "ok": true,
+   "ofertas": 209
+  },
+  {
+   "tienda": "Everlast",
+   "ok": true,
+   "ofertas": 57
+  },
+  {
+   "tienda": "La Charcutería Artesanal",
+   "ok": true,
+   "ofertas": 0
+  },
+  {
+   "tienda": "Las Almendras",
+   "ok": true,
+   "ofertas": 0
+  },
+  {
+   "tienda": "Piwen",
+   "ok": true,
+   "ofertas": 0
+  },
+  {
+   "tienda": "La Cotidiana",
+   "ok": true,
+   "ofertas": 0
+  },
+  {
+   "tienda": "Mixgreen",
+   "ok": true,
+   "ofertas": 27
+  },
+  {
+   "tienda": "Mercado Silvestre",
+   "ok": true,
+   "ofertas": 47
+  },
+  {
+   "tienda": "Comidas La Punta",
+   "ok": true,
+   "ofertas": 0
+  },
+  {
+   "tienda": "CC Nuts",
+   "ok": true,
+   "ofertas": 20
+  },
+  {
+   "tienda": "La Soberanía",
+   "ok": true,
+   "ofertas": 1
+  },
+  {
+   "tienda": "Tostaduría El Pistacho",
+   "ok": true,
+   "ofertas": 0
+  },
+  {
+   "tienda": "Tost",
+   "ok": true,
+   "ofertas": 318
+  },
+  {
+   "tienda": "House Bar",
+   "ok": true,
+   "ofertas": 4
+  },
+  {
+   "tienda": "El Brindis",
+   "ok": true,
+   "ofertas": 233
+  },
+  {
+   "tienda": "Mi Coca-Cola",
+   "ok": true,
+   "ofertas": 66
+  }
+ ]
+}
