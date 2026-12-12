@@ -1,0 +1,876 @@
+{
+ "dias": [
+  {
+   "fecha": "2026-12-12",
+   "creado": "2026-12-12T17:20-03:00",
+   "carrusel": [
+    "carrusel_0.jpg",
+    "carrusel_1.jpg",
+    "carrusel_2.jpg",
+    "carrusel_3.jpg",
+    "carrusel_4.jpg",
+    "carrusel_5.jpg",
+    "carrusel_6.jpg",
+    "carrusel_7.jpg"
+   ],
+   "historias": [
+    "historia_promo.jpg"
+   ],
+   "texto": "🔥 Los ofertazos de hoy, sábado 12 de diciembre\n\n1. Juego Desatornilladores 38 En 1 Negro Ugreen Cm372 en Hites: $17.990 (antes $99.990, -82%)\n👉 https://www.hites.com/juego-desatornilladores-38-en-1-negro-ugreen-cm372-10321000113001.html\n2. Banano mujer tachas café en Tricot: $5.990 (antes $33.990, -82%)\n👉 https://www.tricot.cl/banano-mujer-tachas-cafe-645910.html\n3. Vestido Corto Mujer Negro en Falabella: $11.990 (antes $54.990, -78%)\n👉 https://www.falabella.com/falabella-cl/product/145508308/vestido-mujer\n4. Alfombra Tesoro 120X170 77301821 en Sodimac: $44.000 (antes $200.000, -78%)\n👉 https://www.sodimac.cl/sodimac-cl/articulo/152088901/alfombra-tesoro-120x170-77301821\n5. Scooter Rojo Y Negro Racer en abc: $8.500 (antes $29.990, -72%)\n👉 https://www.abc.cl/scooter-rojo-y-negro-racer/28580754.html\n6. Pantalon liso en iO: $11.997 (antes $39.990, -70%)\n👉 https://www.iochile.cl/bottoms-io-11020125014114.html\n7. Colchón Advanced Grosor 25 cms Sommers en Kios Club: $94.990 (antes $269.990, -65%)\n👉 https://kiosclub.com/products/colchon-advanced-grosor-25-cms-sommers\n\nEstas y más de 25.205 ofertas desde 50% de descuento en priveofertazos.cl\nEs solo para miembros: pide tu acceso en el link de la bio o escríbenos por DM 💌\n\nPrecios revisados esta mañana; la tienda puede cambiarlos en cualquier momento.\n\n#ofertas #descuentos #ofertaschile #chile #liquidacion #outlet #ahorro #moda #hogar #priveofertazos",
+   "carrusel_ml": [
+    "ml_0.jpg",
+    "ml_1.jpg",
+    "ml_2.jpg",
+    "ml_3.jpg",
+    "ml_4.jpg",
+    "ml_5.jpg",
+    "ml_6.jpg",
+    "ml_7.jpg",
+    "ml_8.jpg",
+    "ml_9.jpg"
+   ],
+   "texto_ml": "🛒 Mercado Libre: 9 ofertazos de hoy, sábado 12 de diciembre\n\n1. Colchón Emma Confort Premium 2 Plazas Color Blanco: $197.990 (antes $593.719, -67%)\n2. Mochila Notebook Hombre Mochila para Portátil de 15,6 Pulgadas, 37L, Ampliable de Gran Capacidad Impermeable y Antirrobo Matein 1364: $17.917 (antes $50.762, -65%)\n3. Monitor Kolke Curvo Led Full Hd 23.6 1920 X 1080 / 75hz. Color Blanco: $69.082 (antes $199.990, -65%)\n4. Magnesio Bisglicinato Düa Labs 120 Cápsulas Para 60 Días: $11.990 (antes $32.990, -64%)\n5. Audífonos Inalámbricos Sleve Pulse ANC Over-Ear con Cancelación de Ruido Activa y 45h de Batería: $24.990 (antes $69.990, -64%)\n6. Trotadora Tm40 Lite Ten Series: $119.990 (antes $299.990, -60%)\n7. Perfume Mykonos Inferno Extrait De Parfum 100 Ml: $44.990 (antes $117.200, -62%)\n8. Set Perfume Her Scret Temptation Edt 80ml + Deo 150ml Ab: $13.990 (antes $39.990, -65%)\n9. Monitor Arzopa Portátil S1 15.6 Con Parlante 1080p Color Negro: $79.990 (antes $199.990, -60%)\n\n👉 Links en priveofertazos.cl (link en la bio): toca «Solo Mercado Libre»\nMás ofertas de Mercado Libre y de +130 tiendas, desde 50% de descuento 💌\n\nPrecios revisados hoy; Mercado Libre puede cambiarlos en cualquier momento.\n\n#mercadolibre #ofertas #descuentos #ofertaschile #chile #ahorro #blackfriday #priveofertazos",
+   "ofertas": [
+    {
+     "id": "hites-10321000113001",
+     "nombre": "Juego Desatornilladores 38 En 1 Negro Ugreen Cm372",
+     "tienda": "Hites",
+     "precio": 17990,
+     "precio_normal": 99990,
+     "descuento": 82,
+     "url": "https://www.hites.com/juego-desatornilladores-38-en-1-negro-ugreen-cm372-10321000113001.html"
+    },
+    {
+     "id": "tricot-645910",
+     "nombre": "Banano mujer tachas café",
+     "tienda": "Tricot",
+     "precio": 5990,
+     "precio_normal": 33990,
+     "descuento": 82,
+     "url": "https://www.tricot.cl/banano-mujer-tachas-cafe-645910.html"
+    },
+    {
+     "id": "falabella-145508308",
+     "nombre": "Vestido Corto Mujer Negro",
+     "tienda": "Falabella",
+     "precio": 11990,
+     "precio_normal": 54990,
+     "descuento": 78,
+     "url": "https://www.falabella.com/falabella-cl/product/145508308/vestido-mujer"
+    },
+    {
+     "id": "sodimac-152088901",
+     "nombre": "Alfombra Tesoro 120X170 77301821",
+     "tienda": "Sodimac",
+     "precio": 44000,
+     "precio_normal": 200000,
+     "descuento": 78,
+     "url": "https://www.sodimac.cl/sodimac-cl/articulo/152088901/alfombra-tesoro-120x170-77301821?exp=so_com"
+    },
+    {
+     "id": "abc-28580754",
+     "nombre": "Scooter Rojo Y Negro Racer",
+     "tienda": "abc",
+     "precio": 8500,
+     "precio_normal": 29990,
+     "descuento": 72,
+     "url": "https://www.abc.cl/scooter-rojo-y-negro-racer/28580754.html"
+    },
+    {
+     "id": "io-274370",
+     "nombre": "Pantalon liso",
+     "tienda": "iO",
+     "precio": 11997,
+     "precio_normal": 39990,
+     "descuento": 70,
+     "url": "https://www.iochile.cl/bottoms-io-11020125014114.html"
+    },
+    {
+     "id": "kiosclub-7366016204867",
+     "nombre": "Colchón Advanced Grosor 25 cms Sommers",
+     "tienda": "Kios Club",
+     "precio": 94990,
+     "precio_normal": 269990,
+     "descuento": 65,
+     "url": "https://kiosclub.com/products/colchon-advanced-grosor-25-cms-sommers"
+    }
+   ]
+  },
+  {
+   "fecha": "2026-12-11",
+   "creado": "2026-12-11T08:16-03:00",
+   "carrusel": [
+    "carrusel_0.jpg",
+    "carrusel_1.jpg",
+    "carrusel_2.jpg",
+    "carrusel_3.jpg",
+    "carrusel_4.jpg",
+    "carrusel_5.jpg",
+    "carrusel_6.jpg",
+    "carrusel_7.jpg"
+   ],
+   "historias": [
+    "historia_promo.jpg"
+   ],
+   "texto": "🔥 Los ofertazos de hoy, viernes 11 de diciembre\n\n1. Polera mujer dorada lazo en Tricot: $3.990 (antes $23.990, -83%)\n👉 https://www.tricot.cl/polera-mujer-dorada-lazo-683336.html\n2. Polerón Liso Regular Sin Mangas Cuello Alto Hombre Herald en Hites: $4.990 (antes $26.990, -82%)\n👉 https://www.hites.com/poleron-liso-regular-sin-mangas-cuello-alto-hombre-herald-954696.html\n3. Alfombra Decora 80X150 3054392 en Sodimac: $17.600 (antes $80.000, -78%)\n👉 https://www.sodimac.cl/sodimac-cl/articulo/147852068/alfombra-decora-80x150-3054392\n4. Neurobión DC Solución inyectable 3 jeringas. en Farmex: $6.207 (antes $22.990, -73%)\n👉 https://www.farmex.cl/products/neurobion-dc-solucion-inyectable-3-jeringas-3\n5. Jockey Hombre Zibel en abc: $4.193 (antes $14.990, -72%)\n👉 https://www.abc.cl/jockey-hombre-zibel/650872.html\n6. Zapatos Fútbol Niños New Balance Tekela Magique v4 FG Amarilla en Sparta: $15.990 (antes $54.990, -71%)\n👉 https://www.sparta.cl/zapatos-futbol-ninos-new-balance-tekela-magique-v4-fg-amarilla-16900000sjt3fj4502.html\n7. Guillermina Niña Sami Azul en Falabella: $6.290 (antes $24.990, -75%)\n👉 https://www.falabella.com/falabella-cl/product/146359097/Guillermina-Nina-Sami-Azul-HUSH-PUPPIES\n\nEstas y más de 26.079 ofertas desde 50% de descuento en priveofertazos.cl\nEs solo para miembros: pide tu acceso en el link de la bio o escríbenos por DM 💌\n\nPrecios revisados esta mañana; la tienda puede cambiarlos en cualquier momento.\n\n#ofertas #descuentos #ofertaschile #chile #liquidacion #outlet #ahorro #moda #hogar #priveofertazos",
+   "carrusel_ml": [
+    "ml_0.jpg",
+    "ml_1.jpg",
+    "ml_2.jpg",
+    "ml_3.jpg",
+    "ml_4.jpg",
+    "ml_5.jpg",
+    "ml_6.jpg",
+    "ml_7.jpg",
+    "ml_8.jpg",
+    "ml_9.jpg"
+   ],
+   "texto_ml": "🛒 Mercado Libre: 9 ofertazos de hoy, viernes 11 de diciembre\n\n1. Colchón Emma Confort Premium 2 Plazas Color Blanco: $197.990 (antes $593.719, -67%)\n2. Mochila Notebook Hombre Mochila para Portátil de 15,6 Pulgadas, 37L, Ampliable de Gran Capacidad Impermeable y Antirrobo Matein 1364: $17.917 (antes $50.762, -65%)\n3. Monitor Kolke Curvo Led Full Hd 23.6 1920 X 1080 / 75hz. Color Blanco: $69.082 (antes $199.990, -65%)\n4. Magnesio Bisglicinato Düa Labs 120 Cápsulas Para 60 Días: $11.990 (antes $32.990, -64%)\n5. Audífonos Inalámbricos Sleve Pulse ANC Over-Ear con Cancelación de Ruido Activa y 45h de Batería: $24.990 (antes $69.990, -64%)\n6. Trotadora Tm40 Lite Ten Series: $119.990 (antes $299.990, -60%)\n7. Perfume Mykonos Inferno Extrait De Parfum 100 Ml: $44.990 (antes $117.200, -62%)\n8. Set Perfume Her Scret Temptation Edt 80ml + Deo 150ml Ab: $13.990 (antes $39.990, -65%)\n9. Monitor Arzopa Portátil S1 15.6 Con Parlante 1080p Color Negro: $79.990 (antes $199.990, -60%)\n\n👉 Links en priveofertazos.cl (link en la bio): toca «Solo Mercado Libre»\nMás ofertas de Mercado Libre y de +130 tiendas, desde 50% de descuento 💌\n\nPrecios revisados hoy; Mercado Libre puede cambiarlos en cualquier momento.\n\n#mercadolibre #ofertas #descuentos #ofertaschile #chile #ahorro #blackfriday #priveofertazos",
+   "ofertas": [
+    {
+     "id": "tricot-683336",
+     "nombre": "Polera mujer dorada lazo",
+     "tienda": "Tricot",
+     "precio": 3990,
+     "precio_normal": 23990,
+     "descuento": 83,
+     "url": "https://www.tricot.cl/polera-mujer-dorada-lazo-683336.html"
+    },
+    {
+     "id": "hites-954696004",
+     "nombre": "Polerón Liso Regular Sin Mangas Cuello Alto Hombre Herald",
+     "tienda": "Hites",
+     "precio": 4990,
+     "precio_normal": 26990,
+     "descuento": 82,
+     "url": "https://www.hites.com/poleron-liso-regular-sin-mangas-cuello-alto-hombre-herald-954696.html"
+    },
+    {
+     "id": "sodimac-147852068",
+     "nombre": "Alfombra Decora 80X150 3054392",
+     "tienda": "Sodimac",
+     "precio": 17600,
+     "precio_normal": 80000,
+     "descuento": 78,
+     "url": "https://www.sodimac.cl/sodimac-cl/articulo/147852068/alfombra-decora-80x150-3054392?exp=so_com"
+    },
+    {
+     "id": "farmex-15549353853110",
+     "nombre": "Neurobión DC Solución inyectable 3 jeringas.",
+     "tienda": "Farmex",
+     "precio": 6207,
+     "precio_normal": 22990,
+     "descuento": 73,
+     "url": "https://www.farmex.cl/products/neurobion-dc-solucion-inyectable-3-jeringas-3"
+    },
+    {
+     "id": "abc-650872",
+     "nombre": "Jockey Hombre Zibel",
+     "tienda": "abc",
+     "precio": 4193,
+     "precio_normal": 14990,
+     "descuento": 72,
+     "url": "https://www.abc.cl/jockey-hombre-zibel/650872.html"
+    },
+    {
+     "id": "sparta-16900000SJT3FJ4502",
+     "nombre": "Zapatos Fútbol Niños New Balance Tekela Magique v4 FG Amarilla",
+     "tienda": "Sparta",
+     "precio": 15990,
+     "precio_normal": 54990,
+     "descuento": 71,
+     "url": "https://www.sparta.cl/zapatos-futbol-ninos-new-balance-tekela-magique-v4-fg-amarilla-16900000sjt3fj4502.html"
+    },
+    {
+     "id": "falabella-146359097",
+     "nombre": "Guillermina Niña Sami Azul",
+     "tienda": "Falabella",
+     "precio": 6290,
+     "precio_normal": 24990,
+     "descuento": 75,
+     "url": "https://www.falabella.com/falabella-cl/product/146359097/Guillermina-Nina-Sami-Azul-HUSH-PUPPIES"
+    }
+   ]
+  },
+  {
+   "fecha": "2026-12-10",
+   "creado": "2026-12-10T18:37-03:00",
+   "carrusel": [
+    "carrusel_0.jpg",
+    "carrusel_1.jpg",
+    "carrusel_2.jpg",
+    "carrusel_3.jpg",
+    "carrusel_4.jpg",
+    "carrusel_5.jpg",
+    "carrusel_6.jpg",
+    "carrusel_7.jpg"
+   ],
+   "historias": [
+    "historia_promo.jpg"
+   ],
+   "texto": "🔥 Los ofertazos de hoy, jueves 10 de diciembre\n\n1. Polera mujer jacquard en Tricot: $3.990 (antes $23.990, -83%)\n👉 https://www.tricot.cl/polera-mujer-jacquard-719901569.html\n2. Polera Crop Asimetrica Sin Mangas Cuello Recto Mujer Rolly Go en Hites: $4.990 (antes $29.990, -83%)\n👉 https://www.hites.com/polera-crop-asimetrica-sin-mangas-cuello-recto-mujer-rolly-go-931874.html\n3. Alfombra Duce 200X290 28313062 en Falabella: $88.000 (antes $400.000, -78%)\n👉 https://www.falabella.com/falabella-cl/product/147851261/alfombra-duce-200x290-28313062\n4. Scooter Super Azul en Bebesit: $18.990 (antes $64.990, -71%)\n👉 https://www.bebesit.cl/products/scooter-s012-azul\n5. Set 200 Luces LED para Árbol de Navidad Casanova Blanco Cálido en abc: $9.990 (antes $39.990, -75%)\n👉 https://www.abc.cl/set-200-luces-led-para-arbol-de-navidad-casanova-blanco-calido/28342837.html\n6. Cefin Shampoo Ketoconazol 2% x 240 mL. en Farmex: $4.418 (antes $22.090, -80%)\n👉 https://www.farmex.cl/products/cefin-shampoo-ketoconazol-2-x-240-ml-1\n7. Compresor De Aire 50lts / 2.5 Hp / Total Tc255016 en Sodimac: $178.993 (antes $459.990, -61%)\n👉 https://www.sodimac.cl/sodimac-cl/articulo/144247154/Compresor-De-Aire-50lts-2.5-Hp-Total-Tc255016\n\nEstas y más de 27.656 ofertas desde 50% de descuento en priveofertazos.cl\nEs solo para miembros: pide tu acceso en el link de la bio o escríbenos por DM 💌\n\nPrecios revisados esta mañana; la tienda puede cambiarlos en cualquier momento.\n\n#ofertas #descuentos #ofertaschile #chile #liquidacion #outlet #ahorro #moda #hogar #priveofertazos",
+   "carrusel_ml": [
+    "ml_0.jpg",
+    "ml_1.jpg",
+    "ml_2.jpg",
+    "ml_3.jpg",
+    "ml_4.jpg",
+    "ml_5.jpg",
+    "ml_6.jpg",
+    "ml_7.jpg",
+    "ml_8.jpg",
+    "ml_9.jpg"
+   ],
+   "texto_ml": "🛒 Mercado Libre: 9 ofertazos de hoy, jueves 10 de diciembre\n\n1. Colchón Emma Confort Premium 2 Plazas Color Blanco: $197.990 (antes $593.719, -67%)\n2. Mochila Notebook Hombre Mochila para Portátil de 15,6 Pulgadas, 37L, Ampliable de Gran Capacidad Impermeable y Antirrobo Matein 1364: $17.917 (antes $50.762, -65%)\n3. Monitor Kolke Curvo Led Full Hd 23.6 1920 X 1080 / 75hz. Color Blanco: $69.082 (antes $199.990, -65%)\n4. Magnesio Bisglicinato Düa Labs 120 Cápsulas Para 60 Días: $11.990 (antes $32.990, -64%)\n5. Audífonos Inalámbricos Sleve Pulse ANC Over-Ear con Cancelación de Ruido Activa y 45h de Batería: $24.990 (antes $69.990, -64%)\n6. Trotadora Tm40 Lite Ten Series: $119.990 (antes $299.990, -60%)\n7. Perfume Mykonos Inferno Extrait De Parfum 100 Ml: $44.990 (antes $117.200, -62%)\n8. Set Perfume Her Scret Temptation Edt 80ml + Deo 150ml Ab: $13.990 (antes $39.990, -65%)\n9. Monitor Arzopa Portátil S1 15.6 Con Parlante 1080p Color Negro: $79.990 (antes $199.990, -60%)\n\n👉 Links en priveofertazos.cl (link en la bio): toca «Solo Mercado Libre»\nMás ofertas de Mercado Libre y de +130 tiendas, desde 50% de descuento 💌\n\nPrecios revisados hoy; Mercado Libre puede cambiarlos en cualquier momento.\n\n#mercadolibre #ofertas #descuentos #ofertaschile #chile #ahorro #blackfriday #priveofertazos",
+   "ofertas": [
+    {
+     "id": "tricot-719901569",
+     "nombre": "Polera mujer jacquard",
+     "tienda": "Tricot",
+     "precio": 3990,
+     "precio_normal": 23990,
+     "descuento": 83,
+     "url": "https://www.tricot.cl/polera-mujer-jacquard-719901569.html"
+    },
+    {
+     "id": "hites-931874003",
+     "nombre": "Polera Crop Asimetrica Sin Mangas Cuello Recto Mujer Rolly Go",
+     "tienda": "Hites",
+     "precio": 4990,
+     "precio_normal": 29990,
+     "descuento": 83,
+     "url": "https://www.hites.com/polera-crop-asimetrica-sin-mangas-cuello-recto-mujer-rolly-go-931874.html"
+    },
+    {
+     "id": "falabella-147851261",
+     "nombre": "Alfombra Duce 200X290 28313062",
+     "tienda": "Falabella",
+     "precio": 88000,
+     "precio_normal": 400000,
+     "descuento": 78,
+     "url": "https://www.falabella.com/falabella-cl/product/147851261/alfombra-duce-200x290-28313062"
+    },
+    {
+     "id": "bebesit-7526777061561",
+     "nombre": "Scooter Super Azul",
+     "tienda": "Bebesit",
+     "precio": 18990,
+     "precio_normal": 64990,
+     "descuento": 71,
+     "url": "https://www.bebesit.cl/products/scooter-s012-azul"
+    },
+    {
+     "id": "abc-28342837",
+     "nombre": "Set 200 Luces LED para Árbol de Navidad Casanova Blanco Cálido",
+     "tienda": "abc",
+     "precio": 9990,
+     "precio_normal": 39990,
+     "descuento": 75,
+     "url": "https://www.abc.cl/set-200-luces-led-para-arbol-de-navidad-casanova-blanco-calido/28342837.html"
+    },
+    {
+     "id": "farmex-15549436035254",
+     "nombre": "Cefin Shampoo Ketoconazol 2% x 240 mL.",
+     "tienda": "Farmex",
+     "precio": 4418,
+     "precio_normal": 22090,
+     "descuento": 80,
+     "url": "https://www.farmex.cl/products/cefin-shampoo-ketoconazol-2-x-240-ml-1"
+    },
+    {
+     "id": "sodimac-144247154",
+     "nombre": "Compresor De Aire 50lts / 2.5 Hp / Total Tc255016",
+     "tienda": "Sodimac",
+     "precio": 178993,
+     "precio_normal": 459990,
+     "descuento": 61,
+     "url": "https://www.sodimac.cl/sodimac-cl/articulo/144247154/Compresor-De-Aire-50lts-2.5-Hp-Total-Tc255016?exp=so_com"
+    }
+   ]
+  },
+  {
+   "fecha": "2026-12-09",
+   "creado": "2026-12-09T11:58-03:00",
+   "carrusel": [
+    "carrusel_0.jpg",
+    "carrusel_1.jpg",
+    "carrusel_2.jpg",
+    "carrusel_3.jpg",
+    "carrusel_4.jpg",
+    "carrusel_5.jpg",
+    "carrusel_6.jpg",
+    "carrusel_7.jpg"
+   ],
+   "historias": [
+    "historia_promo.jpg"
+   ],
+   "texto": "🔥 Los ofertazos de hoy, miércoles 9 de diciembre\n\n1. Frazada Flannel Acanalada Sherpa Zibel King en abc: $6.000 (antes $29.990, -80%)\n👉 https://www.abc.cl/frazada-flannel-acanalada-sherpa-zibel-king/644841.html\n2. Pantalón Liso Tiro Medio Slim Hombre Skuad en Hites: $5.000 (antes $24.990, -80%)\n👉 https://www.hites.com/pantalon-liso-tiro-medio-slim-hombre-skuad-954563.html\n3. Blusa mujer print tropical en Tricot: $4.990 (antes $23.990, -79%)\n👉 https://www.tricot.cl/blusa-mujer-print-tropical-683238.html\n4. Alfombra cafe de yute sisal 150x200 premium moderna elagante wm en Sodimac: $38.990 (antes $166.990, -77%)\n👉 https://www.sodimac.cl/sodimac-cl/articulo/155688593/alfombra-cafe-de-yute-sisal-150x200-premium-moderna-elagante-wm\n5. Zapatilla Niño Bubblegummers Tokio Blanco - Verde en Falabella: $5.000 (antes $22.990, -78%)\n👉 https://www.falabella.com/falabella-cl/product/144622882/Zapatilla-Nino-Bubblegummers-Tokio-Blanco-Verde\n6. Bicicleta de Aprendizaje Niños Infantil con Frenos Azul en Bebesit: $41.990 (antes $129.990, -68%)\n👉 https://www.bebesit.cl/products/bicicleta-de-aprendizaje-ninos-infantil-con-frenos-azul\n7. Beanie juneau manchado en Surprice: $11.990 (antes $39.990, -70%)\n👉 https://www.surprice.cl/beanie-juneau-manchado-by300488-om156\n\nEstas y más de 27.520 ofertas desde 50% de descuento en priveofertazos.cl\nEs solo para miembros: pide tu acceso en el link de la bio o escríbenos por DM 💌\n\nPrecios revisados esta mañana; la tienda puede cambiarlos en cualquier momento.\n\n#ofertas #descuentos #ofertaschile #chile #liquidacion #outlet #ahorro #moda #hogar #priveofertazos",
+   "carrusel_ml": [
+    "ml_0.jpg",
+    "ml_1.jpg",
+    "ml_2.jpg",
+    "ml_3.jpg",
+    "ml_4.jpg",
+    "ml_5.jpg",
+    "ml_6.jpg",
+    "ml_7.jpg",
+    "ml_8.jpg",
+    "ml_9.jpg"
+   ],
+   "texto_ml": "🛒 Mercado Libre: 9 ofertazos de hoy, miércoles 9 de diciembre\n\n1. Colchón Emma Confort Premium 2 Plazas Color Blanco: $197.990 (antes $593.719, -67%)\n2. Mochila Notebook Hombre Mochila para Portátil de 15,6 Pulgadas, 37L, Ampliable de Gran Capacidad Impermeable y Antirrobo Matein 1364: $17.917 (antes $50.762, -65%)\n3. Monitor Kolke Curvo Led Full Hd 23.6 1920 X 1080 / 75hz. Color Blanco: $69.082 (antes $199.990, -65%)\n4. Magnesio Bisglicinato Düa Labs 120 Cápsulas Para 60 Días: $11.990 (antes $32.990, -64%)\n5. Audífonos Inalámbricos Sleve Pulse ANC Over-Ear con Cancelación de Ruido Activa y 45h de Batería: $24.990 (antes $69.990, -64%)\n6. Trotadora Tm40 Lite Ten Series: $119.990 (antes $299.990, -60%)\n7. Perfume Mykonos Inferno Extrait De Parfum 100 Ml: $44.990 (antes $117.200, -62%)\n8. Set Perfume Her Scret Temptation Edt 80ml + Deo 150ml Ab: $13.990 (antes $39.990, -65%)\n9. Monitor Arzopa Portátil S1 15.6 Con Parlante 1080p Color Negro: $79.990 (antes $199.990, -60%)\n\n👉 Links en priveofertazos.cl (link en la bio): toca «Solo Mercado Libre»\nMás ofertas de Mercado Libre y de +130 tiendas, desde 50% de descuento 💌\n\nPrecios revisados hoy; Mercado Libre puede cambiarlos en cualquier momento.\n\n#mercadolibre #ofertas #descuentos #ofertaschile #chile #ahorro #blackfriday #priveofertazos",
+   "ofertas": [
+    {
+     "id": "abc-644841",
+     "nombre": "Frazada Flannel Acanalada Sherpa Zibel King",
+     "tienda": "abc",
+     "precio": 6000,
+     "precio_normal": 29990,
+     "descuento": 80,
+     "url": "https://www.abc.cl/frazada-flannel-acanalada-sherpa-zibel-king/644841.html"
+    },
+    {
+     "id": "hites-954563002",
+     "nombre": "Pantalón Liso Tiro Medio Slim Hombre Skuad",
+     "tienda": "Hites",
+     "precio": 5000,
+     "precio_normal": 24990,
+     "descuento": 80,
+     "url": "https://www.hites.com/pantalon-liso-tiro-medio-slim-hombre-skuad-954563.html"
+    },
+    {
+     "id": "tricot-683238",
+     "nombre": "Blusa mujer print tropical",
+     "tienda": "Tricot",
+     "precio": 4990,
+     "precio_normal": 23990,
+     "descuento": 79,
+     "url": "https://www.tricot.cl/blusa-mujer-print-tropical-683238.html"
+    },
+    {
+     "id": "sodimac-155688593",
+     "nombre": "Alfombra cafe de yute sisal 150x200 premium moderna elagante wm",
+     "tienda": "Sodimac",
+     "precio": 38990,
+     "precio_normal": 166990,
+     "descuento": 77,
+     "url": "https://www.sodimac.cl/sodimac-cl/articulo/155688593/alfombra-cafe-de-yute-sisal-150x200-premium-moderna-elagante-wm?exp=so_com"
+    },
+    {
+     "id": "falabella-144622882",
+     "nombre": "Zapatilla Niño Bubblegummers Tokio Blanco - Verde",
+     "tienda": "Falabella",
+     "precio": 5000,
+     "precio_normal": 22990,
+     "descuento": 78,
+     "url": "https://www.falabella.com/falabella-cl/product/144622882/Zapatilla-Nino-Bubblegummers-Tokio-Blanco-Verde"
+    },
+    {
+     "id": "bebesit-8282300645561",
+     "nombre": "Bicicleta de Aprendizaje Niños Infantil con Frenos Azul",
+     "tienda": "Bebesit",
+     "precio": 41990,
+     "precio_normal": 129990,
+     "descuento": 68,
+     "url": "https://www.bebesit.cl/products/bicicleta-de-aprendizaje-ninos-infantil-con-frenos-azul"
+    },
+    {
+     "id": "surprice-1996446",
+     "nombre": "Beanie juneau manchado",
+     "tienda": "Surprice",
+     "precio": 11990,
+     "precio_normal": 39990,
+     "descuento": 70,
+     "url": "https://www.surprice.cl/beanie-juneau-manchado-by300488-om156"
+    }
+   ]
+  },
+  {
+   "fecha": "2026-12-08",
+   "creado": "2026-12-08T13:36-03:00",
+   "carrusel": [
+    "carrusel_0.jpg",
+    "carrusel_1.jpg",
+    "carrusel_2.jpg",
+    "carrusel_3.jpg",
+    "carrusel_4.jpg",
+    "carrusel_5.jpg",
+    "carrusel_6.jpg",
+    "carrusel_7.jpg"
+   ],
+   "historias": [
+    "historia_promo.jpg"
+   ],
+   "texto": "🔥 Los ofertazos de hoy, martes 8 de diciembre\n\n1. Trust Maxo Cargador Usb-C De 65 W - White en abc: $9.990 (antes $57.990, -83%)\n👉 https://www.abc.cl/trust-maxo-cargador-usb-c-de-65-w---white/28737327.html\n2. Pasurta 70 mg / 1 ml Solución Inyectable Jeringa Precargada. en Farmex: $44.998 (antes $224.990, -80%)\n👉 https://www.farmex.cl/products/pasurta-70-mg-1-ml-solucion-inyectable-jeringa-precargada\n3. Mini cartera mujer lisa en Tricot: $5.990 (antes $33.990, -82%)\n👉 https://www.tricot.cl/mini-cartera-mujer-lisa-643050.html\n4. Alfombra Whisper 080X150 71441700 en Sodimac: $22.880 (antes $104.000, -78%)\n👉 https://www.sodimac.cl/sodimac-cl/articulo/148352545/alfombra-whisper-080x150-71441700\n5. Camisa Niño Topsis en Hites: $3.990 (antes $16.990, -77%)\n👉 https://www.hites.com/camisa-nino-topsis-936671.html\n6. Lentes deportivos de sol snak speed - uv 400 en Falabella: $3.990 (antes $15.990, -75%)\n👉 https://www.falabella.com/falabella-cl/product/137961958/LENTES-DEPORTIVOS-DE-SOL-SNAK-SPEED-UV-400\n7. Polar isla hombre negro en Kliper: $15.990 (antes $54.990, -71%)\n👉 https://www.kliper.cl/polar-isla-hombre-negro-postw26-m01-st004\n\nEstas y más de 26.520 ofertas desde 50% de descuento en priveofertazos.cl\nEs solo para miembros: pide tu acceso en el link de la bio o escríbenos por DM 💌\n\nPrecios revisados esta mañana; la tienda puede cambiarlos en cualquier momento.\n\n#ofertas #descuentos #ofertaschile #chile #liquidacion #outlet #ahorro #moda #hogar #priveofertazos",
+   "carrusel_ml": [
+    "ml_0.jpg",
+    "ml_1.jpg",
+    "ml_2.jpg",
+    "ml_3.jpg",
+    "ml_4.jpg",
+    "ml_5.jpg",
+    "ml_6.jpg",
+    "ml_7.jpg",
+    "ml_8.jpg",
+    "ml_9.jpg"
+   ],
+   "texto_ml": "🛒 Mercado Libre: 9 ofertazos de hoy, martes 8 de diciembre\n\n1. Colchón Emma Confort Premium 2 Plazas Color Blanco: $197.990 (antes $593.719, -67%)\n2. Mochila Notebook Hombre Mochila para Portátil de 15,6 Pulgadas, 37L, Ampliable de Gran Capacidad Impermeable y Antirrobo Matein 1364: $17.917 (antes $50.762, -65%)\n3. Monitor Kolke Curvo Led Full Hd 23.6 1920 X 1080 / 75hz. Color Blanco: $69.082 (antes $199.990, -65%)\n4. Magnesio Bisglicinato Düa Labs 120 Cápsulas Para 60 Días: $11.990 (antes $32.990, -64%)\n5. Audífonos Inalámbricos Sleve Pulse ANC Over-Ear con Cancelación de Ruido Activa y 45h de Batería: $24.990 (antes $69.990, -64%)\n6. Trotadora Tm40 Lite Ten Series: $119.990 (antes $299.990, -60%)\n7. Perfume Mykonos Inferno Extrait De Parfum 100 Ml: $44.990 (antes $117.200, -62%)\n8. Set Perfume Her Scret Temptation Edt 80ml + Deo 150ml Ab: $13.990 (antes $39.990, -65%)\n9. Monitor Arzopa Portátil S1 15.6 Con Parlante 1080p Color Negro: $79.990 (antes $199.990, -60%)\n\n👉 Links en priveofertazos.cl (link en la bio): toca «Solo Mercado Libre»\nMás ofertas de Mercado Libre y de +130 tiendas, desde 50% de descuento 💌\n\nPrecios revisados hoy; Mercado Libre puede cambiarlos en cualquier momento.\n\n#mercadolibre #ofertas #descuentos #ofertaschile #chile #ahorro #blackfriday #priveofertazos",
+   "ofertas": [
+    {
+     "id": "abc-28737327",
+     "nombre": "Trust Maxo Cargador Usb-C De 65 W - White",
+     "tienda": "abc",
+     "precio": 9990,
+     "precio_normal": 57990,
+     "descuento": 83,
+     "url": "https://www.abc.cl/trust-maxo-cargador-usb-c-de-65-w---white/28737327.html"
+    },
+    {
+     "id": "farmex-15542478700726",
+     "nombre": "Pasurta 70 mg / 1 ml Solución Inyectable Jeringa Precargada.",
+     "tienda": "Farmex",
+     "precio": 44998,
+     "precio_normal": 224990,
+     "descuento": 80,
+     "url": "https://www.farmex.cl/products/pasurta-70-mg-1-ml-solucion-inyectable-jeringa-precargada"
+    },
+    {
+     "id": "tricot-643050",
+     "nombre": "Mini cartera mujer lisa",
+     "tienda": "Tricot",
+     "precio": 5990,
+     "precio_normal": 33990,
+     "descuento": 82,
+     "url": "https://www.tricot.cl/mini-cartera-mujer-lisa-643050.html"
+    },
+    {
+     "id": "sodimac-148352545",
+     "nombre": "Alfombra Whisper 080X150 71441700",
+     "tienda": "Sodimac",
+     "precio": 22880,
+     "precio_normal": 104000,
+     "descuento": 78,
+     "url": "https://www.sodimac.cl/sodimac-cl/articulo/148352545/alfombra-whisper-080x150-71441700?exp=so_com"
+    },
+    {
+     "id": "hites-936671014",
+     "nombre": "Camisa Niño Topsis",
+     "tienda": "Hites",
+     "precio": 3990,
+     "precio_normal": 16990,
+     "descuento": 77,
+     "url": "https://www.hites.com/camisa-nino-topsis-936671.html"
+    },
+    {
+     "id": "falabella-137961958",
+     "nombre": "Lentes deportivos de sol snak speed - uv 400",
+     "tienda": "Falabella",
+     "precio": 3990,
+     "precio_normal": 15990,
+     "descuento": 75,
+     "url": "https://www.falabella.com/falabella-cl/product/137961958/LENTES-DEPORTIVOS-DE-SOL-SNAK-SPEED-UV-400"
+    },
+    {
+     "id": "kliper-3007339",
+     "nombre": "Polar isla hombre negro",
+     "tienda": "Kliper",
+     "precio": 15990,
+     "precio_normal": 54990,
+     "descuento": 71,
+     "url": "https://www.kliper.cl/polar-isla-hombre-negro-postw26-m01-st004"
+    }
+   ]
+  },
+  {
+   "fecha": "2026-12-07",
+   "creado": "2026-12-07T13:13-03:00",
+   "carrusel": [
+    "carrusel_0.jpg",
+    "carrusel_1.jpg",
+    "carrusel_2.jpg",
+    "carrusel_3.jpg",
+    "carrusel_4.jpg",
+    "carrusel_5.jpg",
+    "carrusel_6.jpg",
+    "carrusel_7.jpg"
+   ],
+   "historias": [
+    "historia_promo.jpg"
+   ],
+   "texto": "🔥 Los ofertazos de hoy, lunes 7 de diciembre\n\n1. Bermuda hombre rosada algodón en Tricot: $6.990 (antes $37.990, -82%)\n👉 https://www.tricot.cl/bermuda-hombre-rosada-algodon-720624.html\n2. Frazada Sherpa Estampada Dreams King en abc: $6.000 (antes $25.990, -77%)\n👉 https://www.abc.cl/frazada-sherpa-estampada-dreams-king/644838.html\n3. Alfombra Idetex Jungle / 235x160 Cm en Hites: $53.990 (antes $199.990, -73%)\n👉 https://www.hites.com/alfombra-idetex-jungle-235x160-cm-914722.html\n4. Kit De Asador De Parrilleros Con Motor Electrico 15kg en Sodimac: $53.990 (antes $174.161, -69%)\n👉 https://www.sodimac.cl/sodimac-cl/articulo/152945212/kit-de-asador-de-parrilleros-con-motor-electrico-15kg\n5. Pack 3 Sujetador Top Deportivo Peto Sostén Para Mujer en Falabella: $12.990 (antes $45.990, -72%)\n👉 https://www.falabella.com/falabella-cl/product/125179517/Pack-3-Sujetador-Top-Deportivo-Peto-Sosten-Para-Mujer\n6. Reloj Mesh 1 Negro en Tienda Copec: $5.990 (antes $19.990, -70%)\n👉 https://www.tiendacopec.cl/products/711434-reloj-mujer-mesh-1-negro\n7. Silla de Comer Mimzy Recline Speckled Joie en Bebesit: $79.990 (antes $279.990, -71%)\n👉 https://www.bebesit.cl/products/silla-de-comer-mimzy-recline-speckled-joie\n\nEstas y más de 25.880 ofertas desde 50% de descuento en priveofertazos.cl\nEs solo para miembros: pide tu acceso en el link de la bio o escríbenos por DM 💌\n\nPrecios revisados esta mañana; la tienda puede cambiarlos en cualquier momento.\n\n#ofertas #descuentos #ofertaschile #chile #liquidacion #outlet #ahorro #moda #hogar #priveofertazos",
+   "carrusel_ml": [
+    "ml_0.jpg",
+    "ml_1.jpg",
+    "ml_2.jpg",
+    "ml_3.jpg",
+    "ml_4.jpg",
+    "ml_5.jpg",
+    "ml_6.jpg",
+    "ml_7.jpg",
+    "ml_8.jpg",
+    "ml_9.jpg"
+   ],
+   "texto_ml": "🛒 Mercado Libre: 9 ofertazos de hoy, lunes 7 de diciembre\n\n1. Colchón Emma Confort Premium 2 Plazas Color Blanco: $197.990 (antes $593.719, -67%)\n2. Mochila Notebook Hombre Mochila para Portátil de 15,6 Pulgadas, 37L, Ampliable de Gran Capacidad Impermeable y Antirrobo Matein 1364: $17.917 (antes $50.762, -65%)\n3. Monitor Kolke Curvo Led Full Hd 23.6 1920 X 1080 / 75hz. Color Blanco: $69.082 (antes $199.990, -65%)\n4. Magnesio Bisglicinato Düa Labs 120 Cápsulas Para 60 Días: $11.990 (antes $32.990, -64%)\n5. Audífonos Inalámbricos Sleve Pulse ANC Over-Ear con Cancelación de Ruido Activa y 45h de Batería: $24.990 (antes $69.990, -64%)\n6. Trotadora Tm40 Lite Ten Series: $119.990 (antes $299.990, -60%)\n7. Perfume Mykonos Inferno Extrait De Parfum 100 Ml: $44.990 (antes $117.200, -62%)\n8. Set Perfume Her Scret Temptation Edt 80ml + Deo 150ml Ab: $13.990 (antes $39.990, -65%)\n9. Monitor Arzopa Portátil S1 15.6 Con Parlante 1080p Color Negro: $79.990 (antes $199.990, -60%)\n\n👉 Links en priveofertazos.cl (link en la bio): toca «Solo Mercado Libre»\nMás ofertas de Mercado Libre y de +130 tiendas, desde 50% de descuento 💌\n\nPrecios revisados hoy; Mercado Libre puede cambiarlos en cualquier momento.\n\n#mercadolibre #ofertas #descuentos #ofertaschile #chile #ahorro #blackfriday #priveofertazos",
+   "ofertas": [
+    {
+     "id": "tricot-720624",
+     "nombre": "Bermuda hombre rosada algodón",
+     "tienda": "Tricot",
+     "precio": 6990,
+     "precio_normal": 37990,
+     "descuento": 82,
+     "url": "https://www.tricot.cl/bermuda-hombre-rosada-algodon-720624.html"
+    },
+    {
+     "id": "abc-644838",
+     "nombre": "Frazada Sherpa Estampada Dreams King",
+     "tienda": "abc",
+     "precio": 6000,
+     "precio_normal": 25990,
+     "descuento": 77,
+     "url": "https://www.abc.cl/frazada-sherpa-estampada-dreams-king/644838.html"
+    },
+    {
+     "id": "hites-914722001",
+     "nombre": "Alfombra Idetex Jungle / 235x160 Cm",
+     "tienda": "Hites",
+     "precio": 53990,
+     "precio_normal": 199990,
+     "descuento": 73,
+     "url": "https://www.hites.com/alfombra-idetex-jungle-235x160-cm-914722.html"
+    },
+    {
+     "id": "sodimac-152945212",
+     "nombre": "Kit De Asador De Parrilleros Con Motor Electrico 15kg",
+     "tienda": "Sodimac",
+     "precio": 53990,
+     "precio_normal": 174161,
+     "descuento": 69,
+     "url": "https://www.sodimac.cl/sodimac-cl/articulo/152945212/kit-de-asador-de-parrilleros-con-motor-electrico-15kg?exp=so_com"
+    },
+    {
+     "id": "falabella-125179517",
+     "nombre": "Pack 3 Sujetador Top Deportivo Peto Sostén Para Mujer",
+     "tienda": "Falabella",
+     "precio": 12990,
+     "precio_normal": 45990,
+     "descuento": 72,
+     "url": "https://www.falabella.com/falabella-cl/product/125179517/Pack-3-Sujetador-Top-Deportivo-Peto-Sosten-Para-Mujer"
+    },
+    {
+     "id": "copec-6989059981385",
+     "nombre": "Reloj Mesh 1 Negro",
+     "tienda": "Tienda Copec",
+     "precio": 5990,
+     "precio_normal": 19990,
+     "descuento": 70,
+     "url": "https://www.tiendacopec.cl/products/711434-reloj-mujer-mesh-1-negro"
+    },
+    {
+     "id": "bebesit-8032632504505",
+     "nombre": "Silla de Comer Mimzy Recline Speckled Joie",
+     "tienda": "Bebesit",
+     "precio": 79990,
+     "precio_normal": 279990,
+     "descuento": 71,
+     "url": "https://www.bebesit.cl/products/silla-de-comer-mimzy-recline-speckled-joie"
+    }
+   ]
+  },
+  {
+   "fecha": "2026-12-06",
+   "creado": "2026-12-06T07:42-03:00",
+   "carrusel": [
+    "carrusel_0.jpg",
+    "carrusel_1.jpg",
+    "carrusel_2.jpg",
+    "carrusel_3.jpg",
+    "carrusel_4.jpg",
+    "carrusel_5.jpg",
+    "carrusel_6.jpg",
+    "carrusel_7.jpg"
+   ],
+   "historias": [
+    "historia_promo.jpg"
+   ],
+   "texto": "🔥 Los ofertazos de hoy, domingo 6 de diciembre\n\n1. Enterito mujer palazzo estampado en Tricot: $9.990 (antes $43.990, -77%)\n👉 https://www.tricot.cl/enterito-mujer-palazzo-estampado-684321.html\n2. Home Gym P450 Pro 45 Kg 2.0 en Hites: $194.990 (antes $759.990, -74%)\n👉 https://www.hites.com/home-gym-p450-pro-45-kg-2.0-10567001233001.html\n3. Vestido alana mujer beige en Kliper: $9.990 (antes $39.990, -75%)\n👉 https://www.kliper.cl/vestido-alana-mujer-beige-vekiss25-w01-kv053\n4. Arrimo Medio Elba Natural en Form: $269.900 (antes $939.900, -71%)\n👉 https://form.cl/products/arrimo-medio-elba-natural\n5. Puzzle 1000 Piezas - Gato Charlie panorámico en Falabella: $8.990 (antes $39.990, -78%)\n👉 https://www.falabella.com/falabella-cl/product/153982850/puzzle-rompecabezas-1000-piezas-gato-biblioteca-premium\n6. Parrilla A Carbón Portátil De Alta Resistencia Color Negro en Sodimac: $116.999 (antes $359.999, -68%)\n👉 https://www.sodimac.cl/sodimac-cl/articulo/157416188/parrilla-a-carbon-portatil-de-alta-resistencia-color-negro\n7. Gorro alpine onset merino en Surprice: $11.990 (antes $39.990, -70%)\n👉 https://www.surprice.cl/gorro-alpine-onset-merino-by283243-om3664\n\nEstas y más de 31.095 ofertas desde 50% de descuento en priveofertazos.cl\nEs solo para miembros: pide tu acceso en el link de la bio o escríbenos por DM 💌\n\nPrecios revisados esta mañana; la tienda puede cambiarlos en cualquier momento.\n\n#ofertas #descuentos #ofertaschile #chile #liquidacion #outlet #ahorro #moda #hogar #priveofertazos",
+   "carrusel_ml": [
+    "ml_0.jpg",
+    "ml_1.jpg",
+    "ml_2.jpg",
+    "ml_3.jpg",
+    "ml_4.jpg",
+    "ml_5.jpg",
+    "ml_6.jpg",
+    "ml_7.jpg",
+    "ml_8.jpg",
+    "ml_9.jpg"
+   ],
+   "texto_ml": "🛒 Mercado Libre: 9 ofertazos de hoy, domingo 6 de diciembre\n\n1. Colchón Emma Confort Premium 2 Plazas Color Blanco: $197.990 (antes $593.719, -67%)\n2. Mochila Notebook Hombre Mochila para Portátil de 15,6 Pulgadas, 37L, Ampliable de Gran Capacidad Impermeable y Antirrobo Matein 1364: $17.917 (antes $50.762, -65%)\n3. Monitor Kolke Curvo Led Full Hd 23.6 1920 X 1080 / 75hz. Color Blanco: $69.082 (antes $199.990, -65%)\n4. Magnesio Bisglicinato Düa Labs 120 Cápsulas Para 60 Días: $11.990 (antes $32.990, -64%)\n5. Audífonos Inalámbricos Sleve Pulse ANC Over-Ear con Cancelación de Ruido Activa y 45h de Batería: $24.990 (antes $69.990, -64%)\n6. Trotadora Tm40 Lite Ten Series: $119.990 (antes $299.990, -60%)\n7. Perfume Mykonos Inferno Extrait De Parfum 100 Ml: $44.990 (antes $117.200, -62%)\n8. Set Perfume Her Scret Temptation Edt 80ml + Deo 150ml Ab: $13.990 (antes $39.990, -65%)\n9. Monitor Arzopa Portátil S1 15.6 Con Parlante 1080p Color Negro: $79.990 (antes $199.990, -60%)\n\n👉 Links en priveofertazos.cl (link en la bio): toca «Solo Mercado Libre»\nMás ofertas de Mercado Libre y de +130 tiendas, desde 50% de descuento 💌\n\nPrecios revisados hoy; Mercado Libre puede cambiarlos en cualquier momento.\n\n#mercadolibre #ofertas #descuentos #ofertaschile #chile #ahorro #blackfriday #priveofertazos",
+   "ofertas": [
+    {
+     "id": "tricot-684321",
+     "nombre": "Enterito mujer palazzo estampado",
+     "tienda": "Tricot",
+     "precio": 9990,
+     "precio_normal": 43990,
+     "descuento": 77,
+     "url": "https://www.tricot.cl/enterito-mujer-palazzo-estampado-684321.html"
+    },
+    {
+     "id": "hites-10567001233001",
+     "nombre": "Home Gym P450 Pro 45 Kg 2.0",
+     "tienda": "Hites",
+     "precio": 194990,
+     "precio_normal": 759990,
+     "descuento": 74,
+     "url": "https://www.hites.com/home-gym-p450-pro-45-kg-2.0-10567001233001.html"
+    },
+    {
+     "id": "kliper-2875541",
+     "nombre": "Vestido alana mujer beige",
+     "tienda": "Kliper",
+     "precio": 9990,
+     "precio_normal": 39990,
+     "descuento": 75,
+     "url": "https://www.kliper.cl/vestido-alana-mujer-beige-vekiss25-w01-kv053"
+    },
+    {
+     "id": "form-9130075160884",
+     "nombre": "Arrimo Medio Elba Natural",
+     "tienda": "Form",
+     "precio": 269900,
+     "precio_normal": 939900,
+     "descuento": 71,
+     "url": "https://form.cl/products/arrimo-medio-elba-natural"
+    },
+    {
+     "id": "falabella-153982850",
+     "nombre": "Puzzle 1000 Piezas - Gato Charlie panorámico",
+     "tienda": "Falabella",
+     "precio": 8990,
+     "precio_normal": 39990,
+     "descuento": 78,
+     "url": "https://www.falabella.com/falabella-cl/product/153982850/puzzle-rompecabezas-1000-piezas-gato-biblioteca-premium"
+    },
+    {
+     "id": "sodimac-157416188",
+     "nombre": "Parrilla A Carbón Portátil De Alta Resistencia Color Negro",
+     "tienda": "Sodimac",
+     "precio": 116999,
+     "precio_normal": 359999,
+     "descuento": 68,
+     "url": "https://www.sodimac.cl/sodimac-cl/articulo/157416188/parrilla-a-carbon-portatil-de-alta-resistencia-color-negro?exp=so_com"
+    },
+    {
+     "id": "surprice-2479986",
+     "nombre": "Gorro alpine onset merino",
+     "tienda": "Surprice",
+     "precio": 11990,
+     "precio_normal": 39990,
+     "descuento": 70,
+     "url": "https://www.surprice.cl/gorro-alpine-onset-merino-by283243-om3664"
+    }
+   ]
+  }
+ ],
+ "publicadas": {
+  "2026-11-21": [
+   "abc-28829906",
+   "hites-946398002",
+   "tricot-682004",
+   "bebesit-8078148731065",
+   "surprice-2870885",
+   "sodimac-157920631",
+   "falabella-129966764"
+  ],
+  "2026-11-22": [
+   "tricot-643025",
+   "abc-563851",
+   "hites-965888005",
+   "bebesit-7540879687865",
+   "leonisa-10313068249320",
+   "rockford-8209877598244",
+   "hushpuppies-9011608977582"
+  ],
+  "2026-11-23": [
+   "tricot-720586",
+   "abc-27393730",
+   "hites-943466002",
+   "swarovski-8934",
+   "bebesit-8033630486713",
+   "cic-780642762175-9",
+   "falabella-115860978"
+  ],
+  "2026-11-24": [
+   "abc-29209162",
+   "tricot-720581",
+   "swarovski-8459",
+   "hites-964201004",
+   "bebesit-7594435084473",
+   "falabella-156557665",
+   "sodimac-131843852"
+  ],
+  "2026-11-25": [
+   "tricot-683318",
+   "hites-934925002",
+   "falabella-159300006",
+   "abc-645184",
+   "hushpuppies-9011608846510",
+   "bebesit-8049918345401",
+   "sodimac-115636243"
+  ],
+  "2026-11-26": [
+   "tricot-644718",
+   "hites-964114003",
+   "swarovski-6065",
+   "falabella-145431521",
+   "kitchencenter-6985780428855",
+   "abc-652215",
+   "bebesit-7549212229817"
+  ],
+  "2026-11-27": [
+   "lpk-8249939722546",
+   "hites-928273001",
+   "sodimac-148585721",
+   "lineatre-8878053359922",
+   "tricot-644722",
+   "falabella-151324987",
+   "contrapunto-7268785913931"
+  ],
+  "2026-11-28": [
+   "abc-19525414",
+   "hites-10596000213001",
+   "lineatre-9412586602802",
+   "tricot-133752229",
+   "sodimac-147851332",
+   "swarovski-8114",
+   "falabella-150965446"
+  ],
+  "2026-11-29": [
+   "hites-10596000186001",
+   "tricot-683365",
+   "sodimac-146247432",
+   "swarovski-8644",
+   "falabella-126668350",
+   "contrapunto-8070891143243",
+   "colloky-1294"
+  ],
+  "2026-11-30": [
+   "tricot-683407",
+   "hites-10596000205001",
+   "sodimac-148352589",
+   "hushpuppies-9050372178094",
+   "falabella-prod54275953",
+   "lineatre-8880939696434",
+   "abc-29023832"
+  ],
+  "2026-12-01": [
+   "hites-950370002",
+   "tricot-683325",
+   "sodimac-148585513",
+   "farmex-15521009139894",
+   "lineatre-9412587159858",
+   "falabella-150965444",
+   "bebesit-7549212885177"
+  ],
+  "2026-12-02": [
+   "abc-645058",
+   "tricot-683340",
+   "falabella-152088707",
+   "hites-10596000207001",
+   "sodimac-122801689",
+   "bebesit-8279640441017",
+   "farmex-15520995934390"
+  ],
+  "2026-12-03": [
+   "tricot-643028",
+   "colloky-1522",
+   "sodimac-152088633",
+   "hites-954563005",
+   "falabella-152088645",
+   "farmex-15522623389878",
+   "bebesit-8279642374329"
+  ],
+  "2026-12-04": [
+   "sodimac-148585577",
+   "cic-780642762178-0",
+   "tricot-646100",
+   "surprice-2870879",
+   "falabella-146431435",
+   "hites-953796009",
+   "abc-28804695"
+  ],
+  "2026-12-05": [
+   "hites-10196000623001",
+   "tricot-683212",
+   "sodimac-152088707",
+   "falabella-153982897",
+   "surprice-2742144",
+   "copec-6989258817609",
+   "abc-28913532"
+  ],
+  "2026-12-06": [
+   "tricot-684321",
+   "hites-10567001233001",
+   "kliper-2875541",
+   "form-9130075160884",
+   "falabella-153982850",
+   "sodimac-157416188",
+   "surprice-2479986"
+  ],
+  "2026-12-07": [
+   "tricot-720624",
+   "abc-644838",
+   "hites-914722001",
+   "sodimac-152945212",
+   "falabella-125179517",
+   "copec-6989059981385",
+   "bebesit-8032632504505"
+  ],
+  "2026-12-08": [
+   "abc-28737327",
+   "farmex-15542478700726",
+   "tricot-643050",
+   "sodimac-148352545",
+   "hites-936671014",
+   "falabella-137961958",
+   "kliper-3007339"
+  ],
+  "2026-12-09": [
+   "abc-644841",
+   "hites-954563002",
+   "tricot-683238",
+   "sodimac-155688593",
+   "falabella-144622882",
+   "bebesit-8282300645561",
+   "surprice-1996446"
+  ],
+  "2026-12-10": [
+   "tricot-719901569",
+   "hites-931874003",
+   "falabella-147851261",
+   "bebesit-7526777061561",
+   "abc-28342837",
+   "farmex-15549436035254",
+   "sodimac-144247154"
+  ],
+  "2026-12-11": [
+   "tricot-683336",
+   "hites-954696004",
+   "sodimac-147852068",
+   "farmex-15549353853110",
+   "abc-650872",
+   "sparta-16900000SJT3FJ4502",
+   "falabella-146359097"
+  ],
+  "2026-12-12": [
+   "hites-10321000113001",
+   "tricot-645910",
+   "falabella-145508308",
+   "sodimac-152088901",
+   "abc-28580754",
+   "io-274370",
+   "kiosclub-7366016204867"
+  ]
+ }
+}
