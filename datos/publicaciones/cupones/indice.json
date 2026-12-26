@@ -1,0 +1,358 @@
+{
+ "dias": [
+  {
+   "fecha": "2026-12-19",
+   "historias": [
+    "cupon_01.jpg",
+    "cupon_02.jpg",
+    "cupon_03.jpg",
+    "cupon_04.jpg",
+    "cupon_05.jpg"
+   ],
+   "cupones": [
+    {
+     "m": "Juan Maestro",
+     "c": "JMRETIRO",
+     "ti": "20% de descuento en pedidos con retiro en tienda"
+    },
+    {
+     "m": "Cyzone",
+     "c": "ADVIENTO2027",
+     "ti": "50% de descuento sin monto mínimo con codigo descuento Cyzone"
+    },
+    {
+     "m": "Asics",
+     "c": "SPEED",
+     "ti": "10% de descuento en casi todo el catálogo online con cupon Asics"
+    },
+    {
+     "m": "Termas Cochamó",
+     "c": "",
+     "ti": "20% de descuento con tarjetas Banco de Chile (entretencion)"
+    },
+    {
+     "m": "Roof Burger",
+     "c": "",
+     "ti": "25% dcto en el total de tu boleta lunes y jueves"
+    }
+   ]
+  },
+  {
+   "fecha": "2026-12-20",
+   "historias": [
+    "cupon_01.jpg",
+    "cupon_02.jpg",
+    "cupon_03.jpg",
+    "cupon_04.jpg",
+    "cupon_05.jpg"
+   ],
+   "cupones": [
+    {
+     "m": "Cocha",
+     "c": "XTVZPM8MSVUE",
+     "ti": "$50.000 menos en vuelos internacionales online sobre $830.300"
+    },
+    {
+     "m": "Easy",
+     "c": "STARLINK50",
+     "ti": "$50.000 de descuento en Starlink Mini X con cupon descuento Easy"
+    },
+    {
+     "m": "Sodimac",
+     "c": "DIVERSION10",
+     "ti": "10% en juegos infantiles y SUP seleccionados con cupón Sodimac"
+    },
+    {
+     "m": "Local Burger",
+     "c": "",
+     "ti": "40% de descuento con tarjetas Banco de Chile (40 de descuento visa)"
+    },
+    {
+     "m": "Papa Johns",
+     "c": "",
+     "ti": "25% de dcto. en el total de tu boleta"
+    }
+   ]
+  },
+  {
+   "fecha": "2026-12-21",
+   "historias": [
+    "cupon_01.jpg",
+    "cupon_02.jpg",
+    "cupon_03.jpg",
+    "cupon_04.jpg",
+    "cupon_05.jpg"
+   ],
+   "cupones": [
+    {
+     "m": "Ripley",
+     "c": "CYBERELECTRO10",
+     "ti": "10% extra en refrigeradores Midea y Samsung y lavadora LG de 19 kg"
+    },
+    {
+     "m": "Puma",
+     "c": "PUMAAPP30",
+     "ti": "30% adicional en ropa seleccionada"
+    },
+    {
+     "m": "Despegar",
+     "c": "BFPRINCIPE",
+     "ti": "$100.000 menos en paquete con Bahia Principe Explore Punta Cana"
+    },
+    {
+     "m": "Xiaomi",
+     "c": "",
+     "ti": "47% de descuento con tarjetas Banco de Chile (beneficios y descuentos)"
+    },
+    {
+     "m": "Mercado Libre",
+     "c": "",
+     "ti": "$5.000 de dcto. exclusivo para nuevos usuarios de Mercado Libre"
+    }
+   ]
+  },
+  {
+   "fecha": "2026-12-22",
+   "historias": [
+    "cupon_01.jpg",
+    "cupon_02.jpg",
+    "cupon_03.jpg",
+    "cupon_04.jpg",
+    "cupon_05.jpg"
+   ],
+   "cupones": [
+    {
+     "m": "HP",
+     "c": "OFERTA25",
+     "ti": "$25.000 de descuento en PCs para el hogar"
+    },
+    {
+     "m": "Samsung",
+     "c": "10GALAXY",
+     "ti": "10% de descuento en celulares con codigo descuento Samsung"
+    },
+    {
+     "m": "L'bel",
+     "c": "NAVIDAD60",
+     "ti": "60% de descuento en toda la tienda con codigo descuento L'bel"
+    },
+    {
+     "m": "WOM",
+     "c": "",
+     "ti": "77% de descuento con tarjetas Banco de Chile (beneficios y descuentos)"
+    },
+    {
+     "m": "Nike",
+     "c": "",
+     "ti": "30% de descuento en colección exclusiva Entel"
+    }
+   ]
+  },
+  {
+   "fecha": "2026-12-23",
+   "historias": [
+    "cupon_01.jpg",
+    "cupon_02.jpg",
+    "cupon_03.jpg",
+    "cupon_04.jpg",
+    "cupon_05.jpg"
+   ],
+   "cupones": [
+    {
+     "m": "Temu",
+     "c": "CLEARPAY30",
+     "ti": "Descuento del 30% en pedidos superiores a 39€ para nuevos usuarios | cupón Temu"
+    },
+    {
+     "m": "Lenovo",
+     "c": "LNVPROMO",
+     "ti": "Hasta un 5% de descuento en pedidos seleccionados con cupon descuento Lenovo"
+    },
+    {
+     "m": "Huawei",
+     "c": "AWD3D",
+     "ti": "$50.000 en WATCH D3 individual desde $50.001 en diciembre"
+    },
+    {
+     "m": "PedidosYA",
+     "c": "",
+     "ti": "30% de descuento con tarjetas Banco de Chile (delivery)"
+    },
+    {
+     "m": "Starbucks",
+     "c": "",
+     "ti": "30% descuento todos los martes y miércoles"
+    }
+   ]
+  },
+  {
+   "fecha": "2026-12-24",
+   "historias": [
+    "cupon_01.jpg",
+    "cupon_02.jpg",
+    "cupon_03.jpg",
+    "cupon_04.jpg",
+    "cupon_05.jpg"
+   ],
+   "cupones": [
+    {
+     "m": "Barceló",
+     "c": "CARIBE26",
+     "ti": "10% adicional en el Caribe mexicano con codigo descuento Barceló Hotels & Resorts"
+    },
+    {
+     "m": "Airalo",
+     "c": "NEWTOAIRALO50",
+     "ti": "50% de descuento en tu primera eSIM con codigo descuento Airalo"
+    },
+    {
+     "m": "Cyzone",
+     "c": "NAVIDAD60",
+     "ti": "60% de descuento en toda la tienda con codigo descuento Cyzone"
+    },
+    {
+     "m": "Dunkin’",
+     "c": "",
+     "ti": "30% de descuento con tarjetas Banco de Chile (cafeterias)"
+    },
+    {
+     "m": "Adidas",
+     "c": "",
+     "ti": "20% dcto. en catálogo seleccionado"
+    }
+   ]
+  },
+  {
+   "fecha": "2026-12-25",
+   "historias": [
+    "cupon_01.jpg",
+    "cupon_02.jpg",
+    "cupon_03.jpg",
+    "cupon_04.jpg",
+    "cupon_05.jpg"
+   ],
+   "cupones": [
+    {
+     "m": "Cocha",
+     "c": "CUMPLESKY",
+     "ti": "$80.000 de descuento con Sky Airline con cupon descuento Cocha"
+    },
+    {
+     "m": "Fashion's Park",
+     "c": "EXTRA40",
+     "ti": "40% de descuento con codigo descuento Fashion's Park"
+    },
+    {
+     "m": "Natura",
+     "c": "REGALANATURA",
+     "ti": "50% de descuento en la segunda unidad con cupón Natura"
+    },
+    {
+     "m": "Entel",
+     "c": "",
+     "ti": "77% de descuento con tarjetas Banco de Chile (beneficios y descuentos)"
+    },
+    {
+     "m": "Juan Maestro",
+     "c": "",
+     "ti": "30% Descuento en todo el menú solo los jueves"
+    }
+   ]
+  }
+ ],
+ "recientes": {
+  "airalo|newtoairalo15": "2026-12-18",
+  "just burger|25% dcto. lunes, martes, jueves y domingo": "2026-12-12",
+  "dunkin|30% descuento todos los jueves": "2026-12-13",
+  "lenovo|lnvpromo": "2026-12-23",
+  "loston burger|20% de descuento con tarjetas banco de chile (restaurantes y bares)": "2026-12-05",
+  "doggis|30% dcto en todo el menú solo los miércoles": "2026-12-18",
+  "juan maestro|jmretiro": "2026-12-19",
+  "ripley|cyberelectro10": "2026-12-21",
+  "burger king|25% dcto los días miércoles": "2026-12-15",
+  "kfc|30% de descuento con tarjetas banco de chile (comida rapida)": "2026-12-07",
+  "papa johns|25% de dcto. en el total de tu boleta": "2026-12-20",
+  "dominos pizza|40% dcto. los domingos con el club entel": "2026-12-17",
+  "roof burger|25% dcto en el total de tu boleta lunes y jueves": "2026-12-19",
+  "temu|clearpay30": "2026-12-23",
+  "cine muvix|$4.800 de descuento con tarjetas banco de chile (cine)": "2026-12-04",
+  "nike|30% de descuento en colección exclusiva entel": "2026-12-22",
+  "ripley|cybergarmin": "2026-12-07",
+  "adidas|20% dcto. en catálogo seleccionado": "2026-12-24",
+  "skechers|40% de descuento con tarjetas banco de chile (deportes)": "2026-12-11",
+  "mercado libre|$5.000 de dcto. exclusivo para nuevos usuarios de mercado libre": "2026-12-21",
+  "hp|oferta10": "2026-12-10",
+  "starbucks|30% descuento todos los martes y miércoles": "2026-12-23",
+  "sodimac|pisos10": "2026-12-11",
+  "easy|arbol10": "2026-12-09",
+  "pastas di carla pellerano|20% de descuento con tarjetas banco de chile (restaurantes y bares)": "2026-12-09",
+  "asics|20% de descuento con tarjetas banco de chile (deportes)": "2026-12-13",
+  "majestic|25% dcto. en la carta, todos los días": "2026-12-09",
+  "wanted burger|20% de descuento con tarjetas banco de chile (restaurantes y bares)": "2026-12-10",
+  "juan maestro|30% descuento en todo el menú solo los jueves": "2026-12-25",
+  "fashion's park|extra20": "2026-12-12",
+  "lenovo|wksoff": "2026-12-18",
+  "local burger|40% de descuento con tarjetas banco de chile (40 de descuento visa)": "2026-12-20",
+  "fashion's park|black40": "2026-12-17",
+  "falabella|black10": "2026-12-04",
+  "abc|lenovo15": "2026-12-04",
+  "viajes falabella|bfskynac": "2026-12-05",
+  "barceló|caribe26": "2026-12-24",
+  "despegar|5xblack": "2026-12-06",
+  "hites|honorwatch": "2026-12-06",
+  "entel|77% de descuento con tarjetas banco de chile (beneficios y descuentos)": "2026-12-25",
+  "mamut|mamutretiro": "2026-12-07",
+  "natura|naturafriday": "2026-12-07",
+  "huawei|awgt7d": "2026-12-08",
+  "cyzone|cyber60": "2026-12-08",
+  "samsung|mna8sno5": "2026-12-08",
+  "el naturalista|15% de descuento con tarjetas banco de chile (beneficios y descuentos)": "2026-12-08",
+  "airalo|newtoairalo50": "2026-12-24",
+  "cocha|cumpleibero": "2026-12-09",
+  "puma|pumacyber1526": "2026-12-10",
+  "falabella|flex10": "2026-12-10",
+  "despegar|bfridaysantinho": "2026-12-11",
+  "barceló|urb10": "2026-12-11",
+  "ópticas place vendôme|desde 10% de dcto. en anteojos ópticos, de contacto y de sol": "2026-12-11",
+  "nike|ppty6k20": "2026-12-12",
+  "ripley|hp10": "2026-12-12",
+  "otto burger|40% de descuento con tarjetas banco de chile (40 de descuento visa)": "2026-12-12",
+  "doggis|doggisretiro": "2026-12-13",
+  "huawei|awgtr2d": "2026-12-13",
+  "samsung|15tabs12": "2026-12-13",
+  "puma|pumacyber1026": "2026-12-15",
+  "abc|xiaomi20": "2026-12-15",
+  "cocha|afiliadospaq": "2026-12-15",
+  "inferno burger|20% de descuento con tarjetas banco de chile (restaurantes y bares)": "2026-12-15",
+  "despegar|bfridaysol": "2026-12-16",
+  "hp|navidad25": "2026-12-16",
+  "barceló|early27": "2026-12-16",
+  "starbucks|30% de descuento con tarjetas banco de chile (cafeterias)": "2026-12-16",
+  "belsport|20% de dcto. en belsport": "2026-12-16",
+  "l'bel|adviento2027": "2026-12-17",
+  "nike|regala30": "2026-12-17",
+  "domino’s pizza|40% de descuento con tarjetas banco de chile (restaurantes y bares)": "2026-12-17",
+  "huawei|afc2sd": "2026-12-18",
+  "rappi mcdonald´s|30% de descuento con tarjetas banco de chile (delivery)": "2026-12-18",
+  "cyzone|adviento2027": "2026-12-19",
+  "asics|speed": "2026-12-19",
+  "termas cochamó|20% de descuento con tarjetas banco de chile (entretencion)": "2026-12-19",
+  "cocha|xtvzpm8msvue": "2026-12-20",
+  "easy|starlink50": "2026-12-20",
+  "sodimac|diversion10": "2026-12-20",
+  "puma|pumaapp30": "2026-12-21",
+  "despegar|bfprincipe": "2026-12-21",
+  "xiaomi|47% de descuento con tarjetas banco de chile (beneficios y descuentos)": "2026-12-21",
+  "hp|oferta25": "2026-12-22",
+  "samsung|10galaxy": "2026-12-22",
+  "l'bel|navidad60": "2026-12-22",
+  "wom|77% de descuento con tarjetas banco de chile (beneficios y descuentos)": "2026-12-22",
+  "huawei|awd3d": "2026-12-23",
+  "pedidosya|30% de descuento con tarjetas banco de chile (delivery)": "2026-12-23",
+  "cyzone|navidad60": "2026-12-24",
+  "dunkin’|30% de descuento con tarjetas banco de chile (cafeterias)": "2026-12-24",
+  "cocha|cumplesky": "2026-12-25",
+  "fashion's park|extra40": "2026-12-25",
+  "natura|regalanatura": "2026-12-25"
+ }
+}

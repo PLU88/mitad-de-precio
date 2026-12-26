@@ -1,0 +1,22 @@
+{
+ "actualizado": "2026-12-25T21:25:30+00:00",
+ "total": 1160,
+ "fuentes": {
+  "Picodi": {
+   "ok": true,
+   "cupones": 139
+  },
+  "Banco de Chile": {
+   "ok": true,
+   "cupones": 940
+  },
+  "Entel": {
+   "ok": true,
+   "cupones": 83
+  },
+  "Club Metrogas": {
+   "ok": true,
+   "cupones": 12
+  }
+ }
+}
